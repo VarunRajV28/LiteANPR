@@ -1,15 +1,15 @@
 ======================================================================
 BATCH PROCESSING SUMMARY
 ======================================================================
-Total images:     2
-Successful:       2
-Failed:           0
-Time elapsed:     10.97 seconds
-Avg per image:    5.48 seconds
+Total images:   2
+Successful:     2
+Failed:         0
+Time elapsed:   5.46 seconds
+Avg per image:  2.73 seconds
 ======================================================================
 
 DETECTED LICENSE PLATES:
 ======================================================================
-Datacluster_number_plates (1).jpg   -> Tn.23L"454,7         (24%)
-Datacluster_number_plates (1).jpg   -> Tn.23L"454,7         (24%)
+Datacluster_number_plates (1).jpg   -> IN302500479E6EKLO2BH4659 (54%)
+Datacluster_number_plates (1).jpg   -> IN302500479E6EKLO2BH4659 (54%)
 ======================================================================
